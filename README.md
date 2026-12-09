@@ -1043,6 +1043,10 @@ Must-read Papers on Large Language Model Agents.
    *Jonas Becker, Lars Benedikt Kaesberg, Niklas Bauer, Jan Philip Wahle, Terry Ruas, Bela Gipp.* [[abs](https://arxiv.org/abs/2509.11656)] [[code](https://github.com/Multi-Agent-LLMs/mallm)], 2025.9
 
 
+10. **HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?**
+
+    *Yuhao Wu, Jingyuan Zhang, Jiajun Shi, Xinping Lei, Qingshui Gu, Yuxuan Zhang, et al.* [[abs](https://arxiv.org/abs/2609.01437)], 2026.09
+
 
 ### 🔖 Others
 
