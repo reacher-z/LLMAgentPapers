@@ -1241,6 +1241,8 @@ Must-read Papers on Large Language Model Agents.
 29. **Same Patient, Different Order: Action-Level Reliability of Clinical LLM Agents Under Repeated Runs**
 
     *Rohith Reddy Bellibatlu, Manpreet Singh, Zhoutian Han, Wenbin Zhang.* [[abs](https://arxiv.org/abs/2609.13582)], 2026.9
+30. **Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports**
+   *Yang Yao, Yixu Wang, Yuxuan Zhang, Yi Lu, Tianle Gu, Lingyu Li, Dingyi Zhao, Keming Wu, Haozhe Wang, Ping Nie, Yan Teng, Yingchun Wang.* [[abs](https://arxiv.org/abs/2510.02190)] [[code](https://github.com/EVIGBYEN/DrBench)], 2025.10
 
 ###  Types of Tools
 
