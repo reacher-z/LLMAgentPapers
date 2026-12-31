@@ -1242,6 +1242,10 @@ Must-read Papers on Large Language Model Agents.
 
     *Rohith Reddy Bellibatlu, Manpreet Singh, Zhoutian Han, Wenbin Zhang.* [[abs](https://arxiv.org/abs/2609.13582)], 2026.9
 
+30. **StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs**
+
+    *Jialin Yang, Dongfu Jiang, Lipeng He, Sherman Siu, Yuxuan Zhang, Disen Liao, Zhuofeng Li, Huaye Zeng, Yiming Jia, Haozhe Wang, Benjamin Schneider, Chi Ruan, Wentao Ma, Zhiheng Lyu, Yifei Wang, Yi Lu, Quy Duc Do, Ziyan Jiang, Ping Nie, Wenhu Chen.* [[abs](https://arxiv.org/abs/2505.20139)] [[code](https://github.com/TIGER-AI-Lab/StructEval)], 2025.5
+
 ###  Types of Tools
 
 |      Types      | Tools                                                        |
